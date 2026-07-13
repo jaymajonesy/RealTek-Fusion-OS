@@ -1,0 +1,26 @@
+# Python dependencies for RealTek-Fusion-OS
+# Install with: pip3 install -r requirements.txt
+
+# Development
+pylint>=2.15.0
+pytest>=7.2.0
+pytest-cov>=4.0.0
+black>=22.0.0
+
+# AI/ML (for future Kash enhancements)
+numpy>=1.23.0
+scipy>=1.9.0
+
+# API & Web (for Ali browser and future services)
+requests>=2.28.0
+flask>=2.2.0
+fastapi>=0.95.0
+uvicorn>=0.20.0
+
+# Utilities
+pyyaml>=6.0
+toml>=0.10.0
+click>=8.1.0
+
+# Testing
+mock>=4.0.0
